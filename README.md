@@ -1,5 +1,8 @@
 # PDFLito
 
+> **Hinweis:** Diese Ablage enthält die Arbeitsfassung, mit der das Ingenieurbüro selbst arbeitet. Sie ist nicht für
+> Dritte bestimmt und wird ohne Zusagen bereitgestellt. Sicherheitslücken bitte an sicherheit@ing-bassam.de melden.
+
 PDFLito ist das PDF-Programm des Ingenieurbüros für Windows: PDF-Dateien ansehen, kommentieren,
 stempeln, Seiten ordnen, Texte erkennen (OCR für Deutsch und Englisch, mit Umlauten und ß),
 Pläne vermessen und Aufmaße erstellen.
